@@ -6,17 +6,17 @@ pipeline {
     }
 
     environment {
-        DOCKER_USER     = 'YOUR_DOCKERHUB_USER'
+        DOCKER_USER     = 'pankajlinghate'
         IMAGE_NAME      = 'spring-demo'
         IMAGE_TAG       = "${BUILD_NUMBER}"
         FULL_IMAGE      = "${DOCKER_USER}/${IMAGE_NAME}:${IMAGE_TAG}"
         SONAR_PROJECT   = 'spring-demo'
     }
-
+ 
     stages {
         stage('1. Git Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/YOUR_GITHUB_USER/devops-spring-demo.git'
+                git branch: 'main', url: 'https://github.com/plinghate/employee-devops-project.git'
             }
         }
 
